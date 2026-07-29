@@ -1,0 +1,6 @@
+{
+  "name": "Ebène & Eclat",
+  "description": "L'élégance biologique et la beauté africaine réinventée. Cosmétiques naturels & confection sur-mesure d'Afrique de l'Ouest.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
